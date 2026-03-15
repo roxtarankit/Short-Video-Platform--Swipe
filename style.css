@@ -55,7 +55,7 @@ section {
 
 }
 
-.reel img {
+.reel video {
     height: 100%;
     width: 100%;
     object-fit: cover;
@@ -137,4 +137,8 @@ section {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+.love{
+    color: red;
 }
